@@ -1,0 +1,281 @@
+/* ============================================
+   SAFENODE — RIGHT PANEL CSS
+   panel.css
+   ============================================ */
+
+/* --- SAĞ PANEL KAPSAYICI --- */
+#right-panel {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 320px;
+    height: 100vh;
+    background: rgba(7, 8, 12, 0.85);
+    border-left: 1px solid rgba(0, 212, 255, 0.15);
+    backdrop-filter: blur(16px);
+    z-index: 500;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding: 20px 16px;
+    box-sizing: border-box;
+    gap: 16px;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(0, 212, 255, 0.3) transparent;
+}
+
+/* --- PANEL BAŞLIĞI --- */
+.panel-header {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.65rem;
+    letter-spacing: 3px;
+    color: rgba(0, 212, 255, 0.6);
+    text-transform: uppercase;
+    padding-bottom: 10px;
+    border-bottom: 1px solid rgba(0, 212, 255, 0.1);
+}
+
+/* ============================================
+   1. RİSK PROFİLİ KARTI
+   ============================================ */
+#risk-profile-card {
+    border-radius: 4px;
+    padding: 16px;
+    border: 1px solid rgba(0, 212, 255, 0.2);
+    background: rgba(255, 255, 255, 0.04);
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Renk bantı solda */
+#risk-profile-card::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 4px;
+    height: 100%;
+    background: var(--risk-color, #00d4ff);
+    transition: background 0.4s ease;
+}
+
+.profile-location {
+    font-size: 0.7rem;
+    color: rgba(255,255,255,0.4);
+    font-family: 'Orbitron', sans-serif;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+}
+
+.profile-name {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #ffffff;
+    font-family: 'Orbitron', sans-serif;
+    margin-bottom: 12px;
+}
+
+.profile-score-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.profile-score {
+    font-size: 2rem;
+    font-weight: 700;
+    font-family: 'Orbitron', sans-serif;
+    color: var(--risk-color, #00d4ff);
+    text-shadow: 0 0 20px var(--risk-color, #00d4ff);
+    transition: all 0.4s ease;
+}
+
+.profile-level {
+    font-size: 0.65rem;
+    font-family: 'Orbitron', sans-serif;
+    letter-spacing: 2px;
+    padding: 5px 10px;
+    border-radius: 2px;
+    border: 1px solid var(--risk-color, #00d4ff);
+    color: var(--risk-color, #00d4ff);
+    text-transform: uppercase;
+    transition: all 0.4s ease;
+}
+
+/* Risk renkleri */
+.risk-low      { --risk-color: #00ff88; background: rgba(0, 255, 136, 0.06) !important; }
+.risk-moderate { --risk-color: #ffd700; background: rgba(255, 215, 0, 0.06) !important; }
+.risk-high     { --risk-color: #ff8c00; background: rgba(255, 140, 0, 0.06) !important; }
+.risk-critical { --risk-color: #ff2244; background: rgba(255, 34, 68, 0.06) !important; }
+
+/* Default (seçim yok) */
+.risk-default { --risk-color: #00d4ff; }
+
+/* ============================================
+   2. RİSK ENDEKSİ BARLARI
+   ============================================ */
+#risk-index {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.risk-index-title {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.6rem;
+    letter-spacing: 3px;
+    color: rgba(0, 212, 255, 0.6);
+    text-transform: uppercase;
+    margin-bottom: 4px;
+}
+
+.risk-bar-row {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.risk-bar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.risk-bar-label {
+    font-size: 0.7rem;
+    color: rgba(255,255,255,0.7);
+    font-family: 'Inter', sans-serif;
+    letter-spacing: 0.5px;
+}
+
+.risk-bar-value {
+    font-size: 0.75rem;
+    font-weight: 600;
+    font-family: 'Orbitron', sans-serif;
+    color: #ffffff;
+}
+
+.risk-bar-track {
+    width: 100%;
+    height: 5px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 2px;
+    overflow: hidden;
+}
+
+.risk-bar-fill {
+    height: 100%;
+    border-radius: 2px;
+    transition: width 0.6s ease;
+    width: 0%;
+}
+
+/* Her kriterin rengi */
+.bar-structural  { background: #00d4ff; box-shadow: 0 0 8px #00d4ff; }
+.bar-seismic     { background: #a855f7; box-shadow: 0 0 8px #a855f7; }
+.bar-population  { background: #e2e8f0; box-shadow: 0 0 8px #e2e8f0; }
+.bar-logistics   { background: #fbbf24; box-shadow: 0 0 8px #fbbf24; }
+.bar-healthcare  { background: #f472b6; box-shadow: 0 0 8px #f472b6; }
+.bar-infrastructure { background: #fb923c; box-shadow: 0 0 8px #fb923c; }
+.bar-emergency   { background: #ef4444; box-shadow: 0 0 8px #ef4444; }
+.bar-evacuation  { background: #22c55e; box-shadow: 0 0 8px #22c55e; }
+
+/* ============================================
+   3. CANLI API KARTLARI
+   ============================================ */
+#live-data {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.api-card {
+    padding: 14px;
+    border-radius: 4px;
+    border: 1px solid rgba(255,255,255,0.08);
+    background: rgba(255,255,255,0.02);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.api-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.api-card-title {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.6rem;
+    letter-spacing: 2px;
+    color: rgba(0, 212, 255, 0.6);
+    text-transform: uppercase;
+}
+
+.api-card-status {
+    font-size: 0.6rem;
+    color: #22c55e;
+    font-family: 'Orbitron', sans-serif;
+    letter-spacing: 1px;
+}
+
+.api-main-value {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.api-sub-value {
+    font-size: 0.75rem;
+    color: rgba(255,255,255,0.5);
+}
+
+/* Uyarı bandı */
+.api-warning {
+    font-size: 0.65rem;
+    padding: 5px 8px;
+    border-radius: 2px;
+    font-family: 'Inter', sans-serif;
+    letter-spacing: 0.5px;
+    display: none;
+}
+
+.api-warning.active {
+    display: block;
+}
+
+.api-warning.yellow {
+    background: rgba(251, 191, 36, 0.1);
+    border: 1px solid rgba(251, 191, 36, 0.3);
+    color: #fbbf24;
+}
+
+.api-warning.red {
+    background: rgba(239, 68, 68, 0.1);
+    border: 1px solid rgba(239, 68, 68, 0.3);
+    color: #ef4444;
+}
+
+/* --- DEFAULT DURUM (Seçim Yapılmamış) --- */
+#default-message {
+    text-align: center;
+    padding: 30px 10px;
+    color: rgba(255,255,255,0.2);
+    font-size: 0.75rem;
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+    border: 1px dashed rgba(0,212,255,0.1);
+    border-radius: 4px;
+}
+
+#default-message .icon {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    display: block;
+    opacity: 0.3;
+}

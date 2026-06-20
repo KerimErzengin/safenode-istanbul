@@ -1,0 +1,2181 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.9905422190001,
+                    41.0483847520001
+                ]
+            },
+            "properties": {
+                "name": "Beyoğlu İtfaiye İstasyonu",
+                "ilce": "Şişli",
+                "status": "Grup Amirliği",
+                "address": "Harbiye Mh. Gümüş Sk. No:8   Şişli"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.9974273940001,
+                    41.065135533
+                ]
+            },
+            "properties": {
+                "name": "Mecidiyeköy İtfaiye İstasyonu",
+                "ilce": "Şişli",
+                "status": "Müfreze Amirliği",
+                "address": "Fulya Mh. Garaj Sk. No:12 Mecidiyeköy Şişli"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.019197822,
+                    41.0489075950001
+                ]
+            },
+            "properties": {
+                "name": "Beşiktaş İtfaiye İstasyonu",
+                "ilce": "Beşiktaş",
+                "status": "Grup Amirliği",
+                "address": "Yıldız Mh. Yıldız Park İçi Orhaniye Kapısı No:43 Beşiktaş"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.041893143,
+                    41.0695895260001
+                ]
+            },
+            "properties": {
+                "name": "Ortaköy İtfaiye İstasyonu",
+                "ilce": "Beşiktaş",
+                "status": "Müfreze Amirliği",
+                "address": "Arnavutköy Mh. Kireçhane Sk. No:34  Beşiktaş"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.988800095,
+                    41.095948262
+                ]
+            },
+            "properties": {
+                "name": "Seyrantepe İtfaiye İstasyonu",
+                "ilce": "Kağıthane",
+                "status": "Müfreze Amirliği",
+                "address": "Seyrantepe Mh. İ.Karaosmanoğlu Cd. NO:52 Seyrantepe"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.05481402,
+                    41.114894636
+                ]
+            },
+            "properties": {
+                "name": "İstinye İtfaiye İstasyonu",
+                "ilce": "Sarıyer",
+                "status": "Grup Amirliği",
+                "address": "İstinye Cd. No:106 İstinye"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.0389673760001,
+                    41.1600802780001
+                ]
+            },
+            "properties": {
+                "name": "Sarıyer İtfaiye İstasyonu",
+                "ilce": "Sarıyer",
+                "status": "Grup Amirliği",
+                "address": "Büyükdere Mh. Maltızderesi Sk. No:15 Sarıyer"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.9663814470001,
+                    41.0581184260001
+                ]
+            },
+            "properties": {
+                "name": "Şişli İtfaiye İstasyonu",
+                "ilce": "Şişli",
+                "status": "Grup Amirliği",
+                "address": "Halil Rıfat Paşa Mh. Taşkızak Cd. No:3 Şişli"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.026709958,
+                    41.1355627250001
+                ]
+            },
+            "properties": {
+                "name": "Hacıosman  İtfaiye İstasyonu",
+                "ilce": "Sarıyer",
+                "status": "Müfreze Amirliği",
+                "address": "Büyükdere Cd. Hacıosman Boğaziçi İmar Müdürlüğü İçi Sarıyer"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.0431147520001,
+                    41.186185514
+                ]
+            },
+            "properties": {
+                "name": "Maden  İtfaiye İstasyonu",
+                "ilce": "Sarıyer",
+                "status": "Müfreze Amirliği",
+                "address": "Zekeriyaköy Mh. Kilyos Caddesi No:204 Sarıyer"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.91133,
+                    41.157259
+                ]
+            },
+            "properties": {
+                "name": "Kemerburgaz  İtfaiye İstasyonu",
+                "ilce": "Eyüpsultan",
+                "status": "Müfreze Amirliği",
+                "address": "Mithatpaşa Mh. Selanik Blv. No:80 Kemerburgaz Eyüp"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.9650289960001,
+                    41.086256038
+                ]
+            },
+            "properties": {
+                "name": "Kağıthane  İtfaiye İstasyonu",
+                "ilce": "Eyüpsultan",
+                "status": "Müfreze Amirliği",
+                "address": "Merkez Mh. Osmanpaşa Cd. İski İçi No:7 Nurtepe Kağıthane"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.956073362,
+                    41.065662074
+                ]
+            },
+            "properties": {
+                "name": "Sadabat  İtfaiye İstasyonu",
+                "ilce": "Kağıthane",
+                "status": "Müfreze Amirliği",
+                "address": "İmrahor Cd. Dolapdere Maçka Tünel Girişi Kağıthane"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.881591902,
+                    40.987534673
+                ]
+            },
+            "properties": {
+                "name": "Bakırköy İtfaiye İstasyonu",
+                "ilce": "Bakırköy",
+                "status": "Grup Amirliği",
+                "address": "Koşuyolu Cd. No:45 Bakırköy"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.8977533928282,
+                    41.0423418305463
+                ]
+            },
+            "properties": {
+                "name": "Bayrampaşa İtfaiye İstasyonu",
+                "ilce": "Bayrampaşa",
+                "status": "Grup Amirliği",
+                "address": "Yahya Kemal Caddesi No:85-87 Bayrampaşa"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.953721929,
+                    41.0162600570001
+                ]
+            },
+            "properties": {
+                "name": "Fatih İtfaiye İstasyonu",
+                "ilce": "Fatih",
+                "status": "Grup Amirliği",
+                "address": "Zeyrek Mh. İtfaiye Cd. No:9 Fatih"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.80794926,
+                    40.963164233
+                ]
+            },
+            "properties": {
+                "name": "Florya  İtfaiye İstasyonu",
+                "ilce": "Bakırköy",
+                "status": "Müfreze Amirliği",
+                "address": "Yeşilköy Mh. Yeşilköy Halkalı Cad. No:77 (İBB Florya Sosyal Tesisleri içi) Bakırköy"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.9121305410001,
+                    40.993193369
+                ]
+            },
+            "properties": {
+                "name": "Zeytinburnu  İtfaiye İstasyonu",
+                "ilce": "Zeytinburnu",
+                "status": "Müfreze Amirliği",
+                "address": "Kazlı Çeşme Mh. Zübeyde Hanım Cad. No:4 Zeytinburnu"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.894829767,
+                    41.0261884190001
+                ]
+            },
+            "properties": {
+                "name": "Davutpaşa İtfaiye İstasyonu",
+                "ilce": "Esenler",
+                "status": "Müfreze Amirliği",
+                "address": "Çiftehavuzlar Mh. yıldız cad. no:95 Esenler"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.919442188926,
+                    41.0480899643266
+                ]
+            },
+            "properties": {
+                "name": "Eyüpsultan  İtfaiye İstasyonu",
+                "ilce": "Eyüpsultan",
+                "status": "Müfreze Amirliği",
+                "address": "Rami Cuma Mh. Talimhane Cd. No:8   Rami Eyüpsultan"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.9520091516897,
+                    41.03078860924
+                ]
+            },
+            "properties": {
+                "name": "Balat  İtfaiye İstasyonu",
+                "ilce": "Fatih",
+                "status": "Müfreze Amirliği",
+                "address": "Balat Mh. Ayvansaray Cad. Şair Nedim Parkı İç Yolu No:6 Fatih"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.9763425,
+                    41.009487285
+                ]
+            },
+            "properties": {
+                "name": "Eminönü  İtfaiye İstasyonu",
+                "ilce": "Fatih",
+                "status": "Müfreze Amirliği",
+                "address": "Alemdar Mh. Çatal Çeşme Sk. 48 Eminönü Fatih"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.9341949881054,
+                    41.0090988480699
+                ]
+            },
+            "properties": {
+                "name": "Kocamustafapaşa  İtfaiye İstasyonu",
+                "ilce": "Fatih",
+                "status": "Müfreze Amirliği",
+                "address": "Seyit Ömer Mah. Emrullah Efendi Sok. No:37 Fatih"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.728887415491,
+                    41.2013937354727
+                ]
+            },
+            "properties": {
+                "name": "Arnavutköy İtfaiye İstasyonu",
+                "ilce": "Arnavutköy",
+                "status": "Grup Amirliği",
+                "address": "Nenehatun Mah. Hasan Tahsin Cad. No:36 Arnavutköy"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.8585792010001,
+                    41.050125673
+                ]
+            },
+            "properties": {
+                "name": "Bağcılar İtfaiye İstasyonu",
+                "ilce": "Bağcılar",
+                "status": "Grup Amirliği",
+                "address": "Fevziçakmak Mahallesi Osmangazi Cd. No:185 Bağcılar"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.8936280730001,
+                    41.079085666
+                ]
+            },
+            "properties": {
+                "name": "Gaziosmanpaşa  İtfaiye İstasyonu",
+                "ilce": "Gaziosmanpaşa",
+                "status": "Müfreze Amirliği",
+                "address": "Barbaros Hayrettin Paşa Mh. 1058 Sk. No:40 Küçükköy Gaziosmanpaşa"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.8370495020001,
+                    41.014072045
+                ]
+            },
+            "properties": {
+                "name": "Bahçelievler İtfaiye İstasyonu",
+                "ilce": "Bahçelievler",
+                "status": "Grup Amirliği",
+                "address": "Zafer Mh. Atatürk Cd No:38   Bahçelievler"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.8370495020001,
+                    41.014072045
+                ]
+            },
+            "properties": {
+                "name": "Bahçelievler İtfaiye Eğitim Merkezi",
+                "ilce": "Bahçelievler",
+                "status": "Eğitim Merkezi",
+                "address": "Zafer Mh. Atatürk Cd No:38   Bahçelievler"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.8370495020001,
+                    41.014072045
+                ]
+            },
+            "properties": {
+                "name": "Bahçelievler Ambar Ayniyat Amirliği",
+                "ilce": "Bahçelievler",
+                "status": "Merkez Ambar",
+                "address": "Zafer Mh. Atatürk Cd No:38   Bahçelievler"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.8005402800001,
+                    41.1043458390001
+                ]
+            },
+            "properties": {
+                "name": "Başakşehir İtfaiye İstasyonu",
+                "ilce": "Başakşehir",
+                "status": "Grup Amirliği",
+                "address": "Başakşehir 5. Etap 2. Kısım Şeyh Şamil Cd. Başakşehir"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.8316074388052,
+                    41.1296246388893
+                ]
+            },
+            "properties": {
+                "name": "Habibler  İtfaiye İstasyonu",
+                "ilce": "Sultangazi",
+                "status": "Müfreze Amirliği",
+                "address": "Eski Habibler Mahallesi Çiğdemli Sk No:19 Sultangazi"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.6128577750001,
+                    41.1584970260001
+                ]
+            },
+            "properties": {
+                "name": "Hadımköy  İtfaiye İstasyonu",
+                "ilce": "Arnavutköy",
+                "status": "Müfreze Amirliği",
+                "address": "Hastane Mh. Ayasofya Cad. No:81 Arnavutköy"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.661167248,
+                    41.2757103750001
+                ]
+            },
+            "properties": {
+                "name": "Germe  İtfaiye İstasyonu",
+                "ilce": "Arnavutköy",
+                "status": "Müfreze Amirliği",
+                "address": "Baklalı Mh. Karaburun Yolu Cd. NO:3 Germe Arnavutköy"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.888569,
+                    41.016896
+                ]
+            },
+            "properties": {
+                "name": "Güngören  İtfaiye İstasyonu",
+                "ilce": "Güngören",
+                "status": "Müfreze Amirliği",
+                "address": "Mehmet Nesih Özmen Mahallesi Eski Londra Asfaltı Caddesi No:8   Güngören"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.8674977220001,
+                    41.0645879
+                ]
+            },
+            "properties": {
+                "name": "Esenler  İtfaiye İstasyonu",
+                "ilce": "Esenler",
+                "status": "Müfreze Amirliği",
+                "address": "Oruç Reis Mh. İpek Yolu Cd.Tekstilkent Yanı Esenler"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.937214236,
+                    41.07992625
+                ]
+            },
+            "properties": {
+                "name": "Alibeyköy  İtfaiye İstasyonu",
+                "ilce": "Eyüpsultan",
+                "status": "Müfreze Amirliği",
+                "address": "Çırçır Mh. Atatürk Bulvarı Gündoğdu Sk. No:30 Alibeyköy/Eyüpsultan"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.917240285,
+                    41.0918445890001
+                ]
+            },
+            "properties": {
+                "name": "Akşemsettin  İtfaiye İstasyonu",
+                "ilce": "Gaziosmanpaşa",
+                "status": "Müfreze Amirliği",
+                "address": "Mevlana Mh. 880/1 SK. Akşemsettin Gaziosmanpaşa"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.889288376,
+                    41.1034473980001
+                ]
+            },
+            "properties": {
+                "name": "Sultangazi İtfaiye İstasyonu",
+                "ilce": "Sultangazi",
+                "status": "Grup Amirliği",
+                "address": "Esentepe Mh. 2942 Sk Tuz Deposu Bitişiği Sultangazi"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.7930147320001,
+                    41.022208775
+                ]
+            },
+            "properties": {
+                "name": "Sefaköy  İtfaiye İstasyonu",
+                "ilce": "Küçükçekmece",
+                "status": "Müfreze Amirliği",
+                "address": "İnönü Mh. İstiklal Cd. Bayraktar Sk. No:59  Halkalı Küçükçekmece"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.779939917,
+                    40.9953631860001
+                ]
+            },
+            "properties": {
+                "name": "Küçükçekmece  İtfaiye İstasyonu",
+                "ilce": "Küçükçekmece",
+                "status": "Müfreze Amirliği",
+                "address": "Cennet Mh. 2.Yavuz Selim Cd. No:99 Küçükçekmece"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.851572318,
+                    40.9996248890001
+                ]
+            },
+            "properties": {
+                "name": "Siyavuşpaşa  İtfaiye İstasyonu",
+                "ilce": "Bahçelievler",
+                "status": "Müfreze Amirliği",
+                "address": "Şirinevler Mah. Saray Cd No:38   Bahçelievler"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.741094613,
+                    41.083083188
+                ]
+            },
+            "properties": {
+                "name": "Resneli  İtfaiye İstasyonu",
+                "ilce": "Başakşehir",
+                "status": "Müfreze Amirliği",
+                "address": "Şahintepe Mah. İstiklal Cd. No57/6 Başakşehir"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.7970536560001,
+                    41.0843512970001
+                ]
+            },
+            "properties": {
+                "name": "İkitelli  İtfaiye İstasyonu",
+                "ilce": "Başakşehir",
+                "status": "Müfreze Amirliği",
+                "address": "Ziya Gökalp Mh. Süleyman Demirel Blv. Atatürk San.Sit. Karşısı İkitelli Başakşehir"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.712983052,
+                    40.9935377040001
+                ]
+            },
+            "properties": {
+                "name": "Avcılar İtfaiye İstasyonu",
+                "ilce": "Avcılar",
+                "status": "Grup Amirliği",
+                "address": "Üniversite Mh. Selvi Sk. No:18 Avcılar"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.5449152900001,
+                    41.0127859030001
+                ]
+            },
+            "properties": {
+                "name": "Büyükçekmece İtfaiye İstasyonu",
+                "ilce": "Büyükçekmece",
+                "status": "Grup Amirliği",
+                "address": "Ekinoba Mah. E5 Yanyol Eski Londra Aslfaltı Cd. No:1 Büyükçekmece"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.64344692,
+                    40.9984332110001
+                ]
+            },
+            "properties": {
+                "name": "Beylikdüzü İtfaiye İstasyonu",
+                "ilce": "Beylikdüzü",
+                "status": "Grup Amirliği",
+                "address": "Büyükşehir Mah. Enver Adakan Cad. No:30 Beylikdüzü"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.4621597081423,
+                    41.1496536627294
+                ]
+            },
+            "properties": {
+                "name": "Çatalca İtfaiye İtfaiye İstasyonu",
+                "ilce": "Çatalca",
+                "status": "Grup Amirliği",
+                "address": "Kaleiçi Mh. Şair N.Halil Onan Bulv. Makbul Sk. No:54 Çatalca"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.362703159,
+                    41.0593878440001
+                ]
+            },
+            "properties": {
+                "name": "Selimpaşa  İtfaiye İstasyonu",
+                "ilce": "Silivri",
+                "status": "Müfreze Amirliği",
+                "address": "Merkez Mah.. 6095 Sok. No:4 Selimpaşa Silivri"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.6756765376776,
+                    41.0705272045445
+                ]
+            },
+            "properties": {
+                "name": "Bahçeşehir  İtfaiye İstasyonu",
+                "ilce": "Başakşehir",
+                "status": "Müfreze Amirliği",
+                "address": "2. Kısım Pazartürk Cad. No:14 Bahçeşehir"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.626425327,
+                    41.0639851340001
+                ]
+            },
+            "properties": {
+                "name": "Kıraç  İtfaiye İstasyonu",
+                "ilce": "Esenyurt",
+                "status": "Müfreze Amirliği",
+                "address": "Akçaburgaz Mh. 3059. Sk.  No:6 Esenyurt"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.6697071557865,
+                    41.0374248396576
+                ]
+            },
+            "properties": {
+                "name": "Esenyurt  İtfaiye İstasyonu",
+                "ilce": "Esenyurt",
+                "status": "Müfreze Amirliği",
+                "address": "Örnek Mah. Ahmet Arif Cad. No:34 Esenyurt"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.6207988350001,
+                    41.0174151410001
+                ]
+            },
+            "properties": {
+                "name": "Beykent İtfaiye  İstasyonu",
+                "ilce": "Büyükçekmece",
+                "status": "Müfreze Amirliği",
+                "address": "Cumhuriyet Mh. Turgut Özal Bulv. No:133 Büyükçekmece"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.4681901660001,
+                    41.03985815
+                ]
+            },
+            "properties": {
+                "name": "Kumburgaz  İtfaiye İstasyonu",
+                "ilce": "Büyükçekmece",
+                "status": "Müfreze Amirliği",
+                "address": "Kumburgaz Mh. Bağderesi Cd. No:9 Büyükçekmece"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.6662496390001,
+                    41.0018443480001
+                ]
+            },
+            "properties": {
+                "name": "Yakuplu  İtfaiye İstasyonu",
+                "ilce": "Beylikdüzü",
+                "status": "Müfreze Amirliği",
+                "address": "Yakuplu Mh. Manolya Cad. Bakırcılar Pirincçiler San. Sit. içi NO:7 Beylikdüzü"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.181273334,
+                    41.4124727170001
+                ]
+            },
+            "properties": {
+                "name": "Binkılıç  İtfaiye İstasyonu",
+                "ilce": "Çatalca",
+                "status": "Müfreze Amirliği",
+                "address": "Fatih Mh. Gazi M.Kemal  Cad. No:3 Çatalca"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.375365268439,
+                    41.4037043825968
+                ]
+            },
+            "properties": {
+                "name": "Çatalca Karacaköy  İtfaiye İstasyonu",
+                "ilce": "Çatalca",
+                "status": "Müfreze Amirliği",
+                "address": "Karacaköy Mh. Karaca Ahmet Paşa cad. Hisar Sok. No:1 Çatalca"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.079603696242,
+                    41.0856832781171
+                ]
+            },
+            "properties": {
+                "name": "Çanta  İtfaiye İstasyonu",
+                "ilce": "Silivri",
+                "status": "Müfreze Amirliği",
+                "address": "Balaban Mah. Atatürk Bulvar Cd. No::105 Çanta Silivri"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.0650600674562,
+                    41.2463877421544
+                ]
+            },
+            "properties": {
+                "name": "Büyükçavuşlu  İtfaiye İstasyonu",
+                "ilce": "Silivri",
+                "status": "Müfreze Amirliği",
+                "address": "Büyükçavuşlu Mh. Büyükçavuşlu Cd. No: 2/4 Silivri"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.255843305,
+                    41.076117998
+                ]
+            },
+            "properties": {
+                "name": "Silivri İtfaiye İstasyonu",
+                "ilce": "Silivri",
+                "status": "Grup Amirliği",
+                "address": "Yeni Mh. General Ali İhsan  Türkkan Cd. No:15 Silivri"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.0511155351996,
+                    41.0488060355849
+                ]
+            },
+            "properties": {
+                "name": "Gümüşyaka  İtfaiye İstasyonu",
+                "ilce": "Silivri",
+                "status": "Müfreze Amirliği",
+                "address": "Merkez Mh. Sahil Yolu Cd.. No:3 Silivri"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.108285902,
+                    41.2332750260001
+                ]
+            },
+            "properties": {
+                "name": "Rumeli Feneri Mahallesi Gönüllü İtfaiye İstasyonu",
+                "ilce": "Sarıyer",
+                "status": "Gönüllü İstasyonu",
+                "address": "Rumeli Feneri Mahallesi/Sarıyer "
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.681990453,
+                    41.346874375
+                ]
+            },
+            "properties": {
+                "name": "Karaburun Mahallesi Gönüllü İtfaiye İstasyonu",
+                "ilce": "Arnavutköy",
+                "status": "Gönüllü İstasyonu",
+                "address": "Karaburun Mahallesi/Arnavutköy"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.612474525,
+                    41.3111794590001
+                ]
+            },
+            "properties": {
+                "name": "Balaban Mahallesi Gönüllü İtfaiye İstasyonu",
+                "ilce": "Arnavutköy",
+                "status": "Gönüllü İstasyonu",
+                "address": "Balaban Mh., Cami Sk., Cami Karşısı. Harun Reşit YILMAZ Arnavutköy"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.4836877400001,
+                    41.2717077620001
+                ]
+            },
+            "properties": {
+                "name": "Dağyenice Mahallesi Gönüllü İtfaiye İstasyonu",
+                "ilce": "Çatalca",
+                "status": "Gönüllü İstasyonu",
+                "address": "Dağyenice Mahallesi/Çatalca"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.286689698,
+                    41.314827135
+                ]
+            },
+            "properties": {
+                "name": "Gümüşpınar Mahallesi Gönüllü İtfaiye İstasyonu",
+                "ilce": "Çatalca",
+                "status": "Gönüllü İstasyonu",
+                "address": "Gümüşpınar Mahallesi/Çatalca"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.483826892,
+                    41.3292643140001
+                ]
+            },
+            "properties": {
+                "name": "Örencik Mahallesi Gönüllü İtfaiye İstasyonu",
+                "ilce": "Çatalca",
+                "status": "Gönüllü İstasyonu",
+                "address": "Örencik Mahallesi/Çatalca"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.2992248840001,
+                    41.478235501
+                ]
+            },
+            "properties": {
+                "name": "Yalıköy Mahallesi Gönüllü İtfaiye İstasyonu",
+                "ilce": "Çatalca",
+                "status": "Gönüllü İstasyonu",
+                "address": "Yalıköy Mahallesi/Çatalca"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.494784468,
+                    41.231748709
+                ]
+            },
+            "properties": {
+                "name": "Kestanelik Mahallesi Gönüllü İtfaiye İstasyonu",
+                "ilce": "Çatalca",
+                "status": "Gönüllü İstasyonu",
+                "address": "Kestanelik Mh. Bağlar Cad. İtibar sok. Çatalca"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.3690476940001,
+                    41.2271157640001
+                ]
+            },
+            "properties": {
+                "name": "Kabakça Mahallesi Gönüllü İtfaiye İstasyonu",
+                "ilce": "Çatalca",
+                "status": "Gönüllü İstasyonu",
+                "address": "Kabakça Mh., Toygar Cad. Ladik Sk. Çatalca"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.1896895300001,
+                    41.1641630880001
+                ]
+            },
+            "properties": {
+                "name": "Büyükkılıçlı Mahallesi Gönüllü İtfaiye İstasyonu",
+                "ilce": "Silivri",
+                "status": "Gönüllü İstasyonu",
+                "address": "Büyükkılıçlı Mahallesi Muhtarlığı/Silivri"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.144945975,
+                    41.281284161
+                ]
+            },
+            "properties": {
+                "name": "Çayırdere Mahallesi Gönüllü İtfaiye İstasyonu",
+                "ilce": "Silivri",
+                "status": "Gönüllü İstasyonu",
+                "address": "Çayırdere Mahallesi/Silivri"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.241803658,
+                    41.30818893
+                ]
+            },
+            "properties": {
+                "name": "Danamandıra Mahallesi Gönüllü İtfaiye İstasyonu",
+                "ilce": "Silivri",
+                "status": "Gönüllü İstasyonu",
+                "address": "Danamandıra Mahallesi/Silivri"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.236729853,
+                    41.1512334670001
+                ]
+            },
+            "properties": {
+                "name": "Fener Mahallesi Gönüllü İtfaiye İstasyonu",
+                "ilce": "Silivri",
+                "status": "Gönüllü İstasyonu",
+                "address": "Fener Mahallesi/Silivri"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.1015119410001,
+                    41.3208711400001
+                ]
+            },
+            "properties": {
+                "name": "Hallaçlı Mahallesi Gönüllü İtfaiye İstasyonu",
+                "ilce": "Çatalca",
+                "status": "Gönüllü İstasyonu",
+                "address": "Hallaçlı Mahallesi/Çatalca"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.8098152630001,
+                    41.2797087220001
+                ]
+            },
+            "properties": {
+                "name": "Akpınar Mahallesi Gönüllü İtfaiye İstasyonu",
+                "ilce": "Eyüpsultan",
+                "status": "Gönüllü İstasyonu",
+                "address": "Akpınar Mahallesi/Eyüpsultan"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.174385,
+                    41.319769
+                ]
+            },
+            "properties": {
+                "name": "Sayalar Mahallesi Gönüllü İtfaiye İstasyonu",
+                "ilce": "Silivri",
+                "status": "Gönüllü İstasyonu",
+                "address": "Sayalar Mahallesi/Silivri"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.95332,
+                    40.99975
+                ]
+            },
+            "properties": {
+                "name": "Şht.Taner Çebi Su Altı/Su Üstü Arama Kurtarma İtfaiye İstasyonu",
+                "ilce": "Fatih",
+                "status": "Grup Amirliği",
+                "address": "Kennedy Cad. No:9 Yenikapı İdo Yanı Fatih"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.0342112304643,
+                    41.2258686018286
+                ]
+            },
+            "properties": {
+                "name": "Yavuz Sultan Selim  İtfaiye İstasyonu",
+                "ilce": "Sarıyer",
+                "status": "Müfreze Amirliği",
+                "address": "Uskumruköy Mah Kilyos cad. Salman Ovası Sk. No:327 Sarıyer"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.912440722,
+                    41.0323448820001
+                ]
+            },
+            "properties": {
+                "name": "Sağmalcılar  İtfaiye İstasyonu",
+                "ilce": "Bayrampaşa",
+                "status": "Müfreze Amirliği",
+                "address": "Tümen Sok. No:5/Bayrampaşa"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.0015836004168,
+                    41.094327306468
+                ]
+            },
+            "properties": {
+                "name": "Değirmenköy  İtfaiye İstasyonu",
+                "ilce": "Silivri",
+                "status": "Müfreze Amirliği",
+                "address": "Fevzi Paşa Mh. Gökçek Sk. No:3 Silivri"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.373732,
+                    41.165385
+                ]
+            },
+            "properties": {
+                "name": "Kuzey Marmara  İtfaiye İstasyonu",
+                "ilce": "Çatalca",
+                "status": "Müfreze Amirliği",
+                "address": "Elbasan Mevkii O-6 yanı/Başakşehir"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.7413197476417,
+                    41.0847371367456
+                ]
+            },
+            "properties": {
+                "name": "K9 Köpekli Arama Eğitim Merkezi",
+                "ilce": "Başakşehir",
+                "status": "Müfreze Amirliği",
+                "address": "Şahintepe Mh. İstiklal Cd. No57/6 Başakşehir"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.8308000005782,
+                    41.0538061803808
+                ]
+            },
+            "properties": {
+                "name": "Mahmutbey  İtfaiye İstasyonu",
+                "ilce": "Bağcılar",
+                "status": "Müfreze Amirliği",
+                "address": "Göztepe Mh. Bosna Cad. No:6 Bağcılar "
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    28.357781,
+                    41.260009
+                ]
+            },
+            "properties": {
+                "name": "İhsaniye Gönüllü İtfaiye istasyonu",
+                "ilce": "Çatalca",
+                "status": "Gönüllü İstasyonu",
+                "address": "İhsaniye Mahallesi, Bent Çıkmazı Sokak. No:6/Çatalca"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.137566721,
+                    40.871669744
+                ]
+            },
+            "properties": {
+                "name": "Adalar İtfaiye İstasyonu",
+                "ilce": "Adalar",
+                "status": "Grup Amirliği",
+                "address": "Maden Mh. Kumsal Sk. No:66 Büyükada"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.236757213,
+                    40.886589992
+                ]
+            },
+            "properties": {
+                "name": "Pendik İtfaiye İstasyonu",
+                "ilce": "Pendik",
+                "status": "Grup Amirliği",
+                "address": "Bahçelievler Mh. Adnan Menderes Bulv. No:45 Pendik"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.2940105010001,
+                    40.8574817860001
+                ]
+            },
+            "properties": {
+                "name": "Tuzla İtfaiye İstasyonu",
+                "ilce": "Tuzla",
+                "status": "Grup Amirliği",
+                "address": "Aydıntepe Mh. Batu Sk. No:4 Tuzla"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.195637278,
+                    40.891744605
+                ]
+            },
+            "properties": {
+                "name": "Kartal İtfaiye İstasyonu",
+                "ilce": "KARTAL",
+                "status": "Grup Amirliği",
+                "address": "Çavuşoğlu Mh. Namık Kemal Cd. No:7 Kartal"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.1453120113147,
+                    40.9296225552233
+                ]
+            },
+            "properties": {
+                "name": "Maltepe İtfaiye İstasyonu",
+                "ilce": "Maltepe",
+                "status": "Grup Amirliği",
+                "address": "Bağlarbaşı Mh.İnönü Cd. Ömür Sk. No:29 Maltepe"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.0701699420001,
+                    40.879523862
+                ]
+            },
+            "properties": {
+                "name": "Burgazada  İtfaiye İstasyonu",
+                "ilce": "Adalar",
+                "status": "Müfreze Amirliği",
+                "address": "Burgaz ada Mh. Yeni Yalı Cd. no:1 Adalar"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.099953468,
+                    40.8764692620001
+                ]
+            },
+            "properties": {
+                "name": "Heybeliada  İtfaiye İstasyonu",
+                "ilce": "Adalar",
+                "status": "Müfreze Amirliği",
+                "address": "Heybeliada Mh. Lozan Zaferi Cd.  No:4 Adalar"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.055862894,
+                    40.906977925
+                ]
+            },
+            "properties": {
+                "name": "Kınalıada  İtfaiye İstasyonu",
+                "ilce": "Adalar",
+                "status": "Müfreze Amirliği",
+                "address": "Kınalıada Mh. Kınalı Fırın Sk. No:16 Adalar"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.2935868540001,
+                    40.9086422410001
+                ]
+            },
+            "properties": {
+                "name": "Kurtköy  İtfaiye İstasyonu",
+                "ilce": "Pendik",
+                "status": "Müfreze Amirliği",
+                "address": "Kurtköy Mh. Çinili Sk. No:2 Kurtköy Pendik"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.352032924071,
+                    40.8859079631184
+                ]
+            },
+            "properties": {
+                "name": "Orhanlı  İtfaiye İstasyonu",
+                "ilce": "Tuzla",
+                "status": "Müfreze Amirliği",
+                "address": "Orhanlı Mh.Demokrasi Cd. No:2   Tuzla"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.3991462540001,
+                    40.8779313700001
+                ]
+            },
+            "properties": {
+                "name": "Tuzla Osb  İtfaiye İstasyonu",
+                "ilce": "Tuzla",
+                "status": "Müfreze Amirliği",
+                "address": "Aydınlı Mah. Tem Yanyol Birlik Org. San. Böl Doğu Cad. No:4 Tuzla"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.311255551,
+                    40.815054918
+                ]
+            },
+            "properties": {
+                "name": "Tuzla Sahil  İtfaiye İstasyonu",
+                "ilce": "Tuzla",
+                "status": "Müfreze Amirliği",
+                "address": "Cami Mh. Şehitler Cd. No:15 Tuzla"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.214902416,
+                    40.9435597520001
+                ]
+            },
+            "properties": {
+                "name": "Yakacık  İtfaiyeİstasyonu",
+                "ilce": "Kartal",
+                "status": "Müfreze Amirliği",
+                "address": "Uğurmumcu Mh.Samandıra Cd.Tem Bağlantı Yolu Çıkışı No:157 Kartal"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.2060323245823,
+                    40.9729158238901
+                ]
+            },
+            "properties": {
+                "name": "Büyükbakkalköy  İtfaiye İstasyonu",
+                "ilce": "Maltepe",
+                "status": "Müfreze Amirliği",
+                "address": "Büyükbakkalköy Mh. Samandıra Yolu cad. No:28 Maltepe"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.1278872010001,
+                    41.0161197480001
+                ]
+            },
+            "properties": {
+                "name": "Ümraniye İtfaiye İstasyonu",
+                "ilce": "Ümraniye",
+                "status": "Grup Amirliği",
+                "address": "Çakmak Mh. Varan Cd. No:2 Ümraniye"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.244569546,
+                    41.015653136
+                ]
+            },
+            "properties": {
+                "name": "Sancaktepe İtfaiye İstasyonu",
+                "ilce": "Sancaktepe",
+                "status": "Grup Amirliği",
+                "address": "Yunus Emre Mh. Barbaros Bul. No:6 Sancaktepe"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.619788638,
+                    41.1763826600001
+                ]
+            },
+            "properties": {
+                "name": "Şile İtfaiye İstasyonu",
+                "ilce": "Şile",
+                "status": "Grup Amirliği",
+                "address": "Balibey Mh. Ağlayan Kaya Cd. No:1 Şile"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.2666969200001,
+                    40.9694095770001
+                ]
+            },
+            "properties": {
+                "name": "Mehmet Akif İtfaiye İstasyonu",
+                "ilce": "Sultanbeyli",
+                "status": "Grup Amirliği",
+                "address": "Mehmetakif Mh. Atatürk Cd. Mustazaf sk. no:26 Sultanbeyli"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.1787045123056,
+                    41.0011237685916
+                ]
+            },
+            "properties": {
+                "name": "Dudullu  İtfaiye İstasyonu",
+                "ilce": "Ümraniye",
+                "status": "Müfreze Amirliği",
+                "address": "Esenkent Mh. Erzincan Cd. Des Sanayi Sitesi İçi NKo:1 Ümraniye"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.333861648,
+                    41.079698916
+                ]
+            },
+            "properties": {
+                "name": "Ömerli  İtfaiye İstasyonu",
+                "ilce": "Çekmeköy",
+                "status": "Müfreze Amirliği",
+                "address": "Ömerli Mh.Ömerli Cd. No:113 Çekmeköy"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.8562633455731,
+                    41.1372253587624
+                ]
+            },
+            "properties": {
+                "name": "Ağva  İtfaiye İstasyonu",
+                "ilce": "Şile",
+                "status": "Müfreze Amirliği",
+                "address": "Şile Cd. No:14 Ağva Şile"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.759672257,
+                    41.1554899290001
+                ]
+            },
+            "properties": {
+                "name": "Şile Karacaköy İtfaiye İstasyonu",
+                "ilce": "Şile",
+                "status": "Müfreze Amirliği",
+                "address": "Taşçıağzı Mevkii Şile Ağva Yolu Üzeri Bekarköyü Sk. No:1 Karacaköy Şile"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.3051937020001,
+                    40.9405998920001
+                ]
+            },
+            "properties": {
+                "name": "Yenişehir  İtfaiye İstasyonu",
+                "ilce": "Pendik",
+                "status": "Müfreze Amirliği",
+                "address": "Yenişehir Mh. Dede Paşa Cd. Altınkum No:4 Pendik"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.147196153,
+                    40.97927127
+                ]
+            },
+            "properties": {
+                "name": "Ataşehir İtfaiye İstasyonu",
+                "ilce": "Ataşehir",
+                "status": "Grup Amirliği",
+                "address": "Kayışdağı Mh. Rumeli Cd. No:2 Ataşehir"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.0117599180001,
+                    41.0198257760001
+                ]
+            },
+            "properties": {
+                "name": "Üsküdar İtfaiye İstasyonu",
+                "ilce": "Üsküdar",
+                "status": "Grup Amirliği",
+                "address": "Aziz Mahmut Hudai Mh. Sümbülzade Sk. No:42 Üsküdar"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.098389469,
+                    41.134281914
+                ]
+            },
+            "properties": {
+                "name": "Beykoz İtfaiye İstasyonu",
+                "ilce": "Beykoz",
+                "status": "Grup Amirliği",
+                "address": "Merkez Mh. Mehmet Yavuz Cd. No:124 Beykoz"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.033433191,
+                    40.991408586
+                ]
+            },
+            "properties": {
+                "name": "Kadıköy İtfaiye İstasyonu",
+                "ilce": "Kadıköy",
+                "status": "Grup Amirliği",
+                "address": "Osmanağa Mh. Söğütlüçeşme Cd. Mahmut Baba Sk. No:4 Kadıköy"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.1390039680001,
+                    41.074491558
+                ]
+            },
+            "properties": {
+                "name": "Çavuşbaşı İtfaiye İstasyonu",
+                "ilce": "Beykoz",
+                "status": "Müfreze Amirliği",
+                "address": "Çiftlik Yunus Emre Cad. No:34 Çavuşbaşaı"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.0762627010001,
+                    41.045071449
+                ]
+            },
+            "properties": {
+                "name": "Çengelköy  İtfaiye İstasyonu",
+                "ilce": "Üsküdar",
+                "status": "Müfreze Amirliği",
+                "address": "M.Akif Ersoy Mh. Bosna Blv. No:115/2 Çengelköy Üsküdar"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.024288862,
+                    41.013841278
+                ]
+            },
+            "properties": {
+                "name": "Zeynep Kamil  İtfaiye İstasyonu",
+                "ilce": "Üsküdar",
+                "status": "Müfreze Amirliği",
+                "address": "Zeynep Kamil Mh. Burhanettin Üstünel Sk. No:2 Üsküdar"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.2732354990001,
+                    41.1621021190001
+                ]
+            },
+            "properties": {
+                "name": "Bozhane  İtfaiye İstasyonu",
+                "ilce": "Beykoz",
+                "status": "Müfreze Amirliği",
+                "address": "Bozhane Mh. Kılıçlı Cd. Kiraz Sk. No:1 Beykoz"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.0684491420001,
+                    40.976470299
+                ]
+            },
+            "properties": {
+                "name": "Erenköy  İtfaiye İstasyonu",
+                "ilce": "Kadıköy",
+                "status": "Müfreze Amirliği",
+                "address": "Göztepe Mh. Tanzimat Sk. No:72 Erenköy Kadıköy"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.0722560190001,
+                    41.0018264710001
+                ]
+            },
+            "properties": {
+                "name": "Ünalan  İtfaiye İstasyonu",
+                "ilce": "Üsküdar",
+                "status": "Müfreze Amirliği",
+                "address": "Ünalan Mh. Libadiye Cd. No:72 Üsküdar"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.0987805010001,
+                    41.0935605020001
+                ]
+            },
+            "properties": {
+                "name": "Kavacık  İtfaiye İstasyonu",
+                "ilce": "Beykoz",
+                "status": "Müfreze Amirliği",
+                "address": "Şehit Sinan Topçu Sinan Eroğlu  Cd.Bila No  Kavacık Beykoz"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.144684559,
+                    40.8497221860001
+                ]
+            },
+            "properties": {
+                "name": "Sedef Adası Gönüllü İtfaiye İstasyonu",
+                "ilce": "Adalar",
+                "status": "Gönüllü İstasyonu",
+                "address": "Sedef Adası Mahallesi/Adalar"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.4876570960001,
+                    41.0628265390001
+                ]
+            },
+            "properties": {
+                "name": "Oruçoğlu Mahallesi Gönüllü İtfaiye İstasyonu",
+                "ilce": "Şile",
+                "status": "Gönüllü İstasyonu",
+                "address": "Oruçoğlu Mahallesi/Şile"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.457901914,
+                    41.183864365
+                ]
+            },
+            "properties": {
+                "name": "Alacalı Mahallesi Gönüllü İtfaiye İstasyonu",
+                "ilce": "Şile",
+                "status": "Gönüllü İstasyonu",
+                "address": "Alacalı Mahallesi/Şile"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.6608075610001,
+                    40.9775149210001
+                ]
+            },
+            "properties": {
+                "name": "Değirmençayırı Mahallesi Gönüllü İtfaiye İstasyonu",
+                "ilce": "Şile",
+                "status": "Gönüllü İstasyonu",
+                "address": "Değirmençayırı Mahallesi/Şile"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.880061391,
+                    41.0861293790001
+                ]
+            },
+            "properties": {
+                "name": "Geredeli Mahallesi Gönüllü İtfaiye İstasyonu",
+                "ilce": "Şile",
+                "status": "Gönüllü İstasyonu",
+                "address": "Geredeli Mahallesi/Şile"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.8042300710001,
+                    41.097924301
+                ]
+            },
+            "properties": {
+                "name": "Gökmaslı Mahallesi Gönüllü İtfaiye İstasyonu",
+                "ilce": "Şile",
+                "status": "Gönüllü İstasyonu",
+                "address": "Gökmaslı Mahallesi/Şile"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.665187142,
+                    41.068477327
+                ]
+            },
+            "properties": {
+                "name": "Teke Mahallesi Gönüllü İtfaiye İstasyonu",
+                "ilce": "Şile",
+                "status": "Gönüllü İstasyonu",
+                "address": "Teke Mahallesi/Şile"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.7319543030001,
+                    41.0807334150001
+                ]
+            },
+            "properties": {
+                "name": "Osmanköy Mahallesi Gönüllü İtfaiye İstasyonu",
+                "ilce": "Şile",
+                "status": "Gönüllü İstasyonu",
+                "address": "Mimarsinan Cd. Bila No /Şile"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.8443543257353,
+                    41.088580296431
+                ]
+            },
+            "properties": {
+                "name": "Kalemköy Mahallesi Gönüllü İtfaiye İstasyonu",
+                "ilce": "Şile",
+                "status": "Gönüllü İstasyonu",
+                "address": "Kalemköy cad. Kalemköy Mh./Şile"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.1354876090001,
+                    41.2053990420001
+                ]
+            },
+            "properties": {
+                "name": "Poyrazköy Mahallesi Gönüllü İtfaiye İstasyonu",
+                "ilce": "Beykoz",
+                "status": "Gönüllü İstasyonu",
+                "address": "Poyrazköy Mahallesi/Beykoz"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.218552276,
+                    41.224596659
+                ]
+            },
+            "properties": {
+                "name": "Riva Mahallesi Gönüllü İtfaiye İstasyonu",
+                "ilce": "Beykoz",
+                "status": "Gönüllü İstasyonu",
+                "address": "Riva Köyü Mahallesi/Beylkoz"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.0907484884157,
+                    41.1752742909199
+                ]
+            },
+            "properties": {
+                "name": "Anadolu Kavağı Mahallesi Gönüllü İtfaiye İstasyonu",
+                "ilce": "Beykoz",
+                "status": "Gönüllü İstasyonu",
+                "address": "Anadolu Kavağı Mahallesi/Beylkoz"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.609611,
+                    41.11984
+                ]
+            },
+            "properties": {
+                "name": "Ovacık Mahallesi Gönüllü İtfaiye istasyonu",
+                "ilce": "Şile",
+                "status": "Gönüllü İstasyonu",
+                "address": "İmrendere Mh. Harmanaltı Mevkii/Şile"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.541354,
+                    41.15524
+                ]
+            },
+            "properties": {
+                "name": "Kızılca Mahallesi Gönüllü İtfaiye İstasyonu",
+                "ilce": "Şile",
+                "status": "Gönüllü İstasyonu",
+                "address": "Kızılca Mahallesi, Kızılcaköy Caddesi /Şile"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.652879,
+                    41.121994
+                ]
+            },
+            "properties": {
+                "name": "Yeniköy Mahallesi Gönüllü İtfaiye İstasyonu",
+                "ilce": "Şile",
+                "status": "Gönüllü İstasyonu",
+                "address": "Yenköy Mahallesi Yeniköy Caddesi No:6 /Şile"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.569554,
+                    41.123193
+                ]
+            },
+            "properties": {
+                "name": " Korucu Mahallesi Gönüllü İtfaiye İstasyonu",
+                "ilce": "Şile",
+                "status": "Gönüllü İstasyonu",
+                "address": "Korucu Mahallesi Balsuyu Sokak/ŞİLE"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.180408,
+                    41.021346
+                ]
+            },
+            "properties": {
+                "name": "Çekmeköy  İtfaiye İstasyonu",
+                "ilce": "Çekmeköy",
+                "status": "Grup Amirliği",
+                "address": "Mehmet Akif Mahallesi Mutaber Sokak No:2/ Çekmeköy"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    29.284181,
+                    40.994233
+                ]
+            },
+            "properties": {
+                "name": "Sultanbeyli İtfaiye İstasyonu",
+                "ilce": "Sultanbeyi",
+                "status": "Müfreze Amirliği",
+                "address": "Battalgazi Mahallesi Kayaören Sokak No:8/ Sultanbeyli"
+            }
+        }
+    ]
+}

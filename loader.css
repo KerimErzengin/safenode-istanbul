@@ -1,0 +1,169 @@
+:root {
+    --bg-dark: #07080c;
+    --accent-blue: #00d4ff;
+    --card-bg: rgba(0, 0, 0, 0.6); 
+    --glow: 0 0 15px rgba(0, 212, 255, 0.4);
+}
+
+body, html { 
+    margin: 0; padding: 0; width: 100%; height: 100%; 
+    background: var(--bg-dark); font-family: 'Inter', sans-serif; 
+    color: white; overflow: hidden; 
+}
+
+/* --- ARKA PLAN SİSTEMİ (Seçimim: Digital Matrix) --- */
+.background-siluet {
+    position: fixed; /* Ekrana mühürler */
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: -1; /* !!! EN KRİTİK: Her şeyin en arkasında olmalı !!! */
+    background: #000; /* Resim yüklenmezse ekran siyah kalsın */
+    overflow: hidden;
+}
+
+/* Tarama Çizgileri Efekti (Fotoğrafın dandikliğini alan pro dokunuş) */
+.background-siluet::after {
+    content: "";
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.2) 50%), 
+                linear-gradient(90deg, rgba(255, 0, 0, 0.03), rgba(0, 255, 0, 0.01), rgba(0, 0, 100, 0.03));
+    background-size: 100% 4px, 3px 100%;
+    z-index: 2;
+    pointer-events: none;
+}
+
+#cyber-city {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Resmi ekrana yayar */
+    display: block; /* Görünür olduğundan emin olalım */
+    opacity: 0.4; /* Çok karanlıksa bunu 0.8 yapıp dene */
+}
+
+/* --- PANEL TASARIMI (Seçimim: Glassmorphism) --- */
+#loader-wrapper {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 12vh; /* Paneli hafif yukarıda tuttuk */
+    z-index: 100;
+}
+
+.loader-content {
+    /* 1. Kapsayıcının pozisyonu ve hizalaması (Burası aynı kalabilir) */
+    position: relative;
+    z-index: 10;
+    width: 90%;
+    max-width: 750px;
+    text-align: center;
+
+    /* 2. !!! SAYDAM ARKA PLAN AYARI !!! */
+    /* Eski değer rgba(7, 8, 12, 0.75) idi. Son rakamı (0.4) yaparak paneli daha şeffaf yapıyoruz. */
+    background: rgba(7, 8, 12, 0.4); 
+
+    /* 3. Estetik Dokunuşlar (Siber hissi veren kısımlar) */
+    border: 1px solid rgba(0, 212, 255, 0.2); /* İnce neon çerçeve */
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.6), inset 0 0 15px rgba(0, 212, 255, 0.05); /* Derinlik ve iç ışıma */
+    backdrop-filter: blur(12px); /* !!! Arka planı hafifletilmiş buğulama !!! Eski değer 20px idi, 12px yaparak resmi daha netleştiriyoruz. */
+    
+    /* 4. İç Boşluk ve Köşeler */
+    padding: 50px;
+    border-radius: 4px; /* Industrial keskin köşeler */
+}
+.glow-text {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 2.8rem;
+    letter-spacing: 12px;
+    text-transform: uppercase;
+    /* Metni degrade yaparak kalitesini artırdık */
+    background: linear-gradient(to bottom, #fff, var(--accent-blue));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0 0 12px rgba(0, 212, 255, 0.4));
+    margin-bottom: 35px;
+}
+
+/* --- YÜKLENME BARI --- */
+.horizontal-bar-wrapper {
+    width: 100%; height: 6px; 
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 0; /* Keskinlik */
+    margin-bottom: 40px;
+    overflow: hidden;
+}
+
+.bar-fill {
+    height: 100%;
+    background: var(--accent-blue);
+    box-shadow: 0 0 20px var(--accent-blue);
+    transition: width 0.2s ease-out;
+}
+
+/* --- VERİ KUTULARI (GRID) --- */
+.stats-grid { 
+    display: grid; 
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 20px; 
+    margin-bottom: 30px; 
+}
+.stat-card {
+    background: rgba(255, 255, 255, 0.02); /* Çok hafif saydamlık */
+    padding: 20px 15px;
+    border: 1px solid rgba(0, 212, 255, 0.1); /* İnce neon çerçeve */
+    border-radius: 4px;
+    text-align: center; /* Ortalanmış daha şık durur */
+    transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+    background: rgba(0, 212, 255, 0.1);
+    border-color: var(--accent-blue);
+    transform: translateY(-5px); /* Üstüne gelince yukarı kayma */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+}
+
+.stat-card .label { 
+    font-size: 0.6rem; /* Küçülttük */
+    color: var(--accent-blue); /* Neon mavi yaptık */
+    display: block; 
+    margin-bottom: 8px; 
+    font-family: 'Orbitron', sans-serif; /* Teknoloji fontu */
+    letter-spacing: 2px; /* Harf arasını açtık (Pro dokunuş) */
+    text-transform: uppercase;
+    opacity: 0.8;
+}
+.stat-card .value { 
+    font-size: 1.4rem; /* Sayıları büyüttük */
+    font-weight: 700; 
+    color: #ffffff; 
+    font-family: 'Orbitron', sans-serif;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.2); /* Hafif beyaz parlama */
+}
+.stat-card.highlight {
+    border-color: rgba(0, 212, 255, 0.5);
+    background: rgba(0, 212, 255, 0.05);
+}
+/* --- TERMINAL --- */
+.terminal-container {
+    background: rgba(0,0,0,0.5);
+    padding: 15px;
+    border-left: 2px solid var(--accent-blue);
+    font-family: 'Courier New', monospace;
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+@keyframes slowZoom {
+    0% { transform: scale(1); }
+    100% { transform: scale(1.15); }
+}

@@ -1,0 +1,328 @@
+/* ============================================
+   SAFENODE — EDITOR MODE CSS
+   editor.css
+   ============================================ */
+
+/* --- EDITOR TEMA DEĞİŞKENLERİ --- */
+body.editor-mode {
+    --accent-blue: #ff3b30;
+    --glow: 0 0 15px rgba(255, 59, 48, 0.4);
+}
+
+body.editor-mode #left-panel,
+body.editor-mode #right-panel {
+    border-color: rgba(255, 59, 48, 0.2);
+}
+
+body.editor-mode .section-title {
+    color: rgba(255, 59, 48, 0.6);
+}
+
+body.editor-mode .section-title::after {
+    background: rgba(255, 59, 48, 0.1);
+}
+
+body.editor-mode .left-panel-logo {
+    background: linear-gradient(to right, #fff, #ff3b30);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+body.editor-mode .panel-header {
+    color: rgba(255, 59, 48, 0.6);
+}
+
+body.editor-mode .risk-index-title {
+    color: rgba(255, 59, 48, 0.6);
+}
+
+body.editor-mode .sf-select,
+body.editor-mode .sf-search {
+    border-color: rgba(255, 59, 48, 0.2);
+}
+
+body.editor-mode .sf-select:focus,
+body.editor-mode .sf-search:focus {
+    border-color: rgba(255, 59, 48, 0.5);
+    background-color: rgba(255, 59, 48, 0.05);
+}
+
+/* Harita karartma */
+body.editor-mode #map {
+    filter: brightness(0.7) contrast(1.1) saturate(0.3);
+}
+
+/* --- EDITOR MODE BUTONU --- */
+.editor-toggle-container {
+    padding: 16px 16px 20px;
+    margin-top: auto;
+    border-top: 1px solid rgba(255, 59, 48, 0.15);
+    position: sticky;
+    bottom: 0;
+    background: rgba(7, 8, 12, 0.95);
+    backdrop-filter: blur(8px);
+}
+
+.editor-toggle-btn {
+    width: 100%;
+    padding: 10px;
+    background: transparent;
+    border: 1px solid rgba(255, 59, 48, 0.4);
+    color: rgba(255, 59, 48, 0.8);
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.6rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    cursor: pointer;
+    border-radius: 2px;
+    transition: all 0.2s ease;
+}
+
+.editor-toggle-btn:hover {
+    background: rgba(255, 59, 48, 0.1);
+    border-color: #ff3b30;
+    color: #ff3b30;
+    box-shadow: 0 0 12px rgba(255, 59, 48, 0.3);
+}
+
+body.editor-mode .editor-toggle-btn {
+    background: rgba(255, 59, 48, 0.15);
+    border-color: #ff3b30;
+    color: #ff3b30;
+    box-shadow: 0 0 15px rgba(255, 59, 48, 0.3);
+}
+
+/* --- EDITOR PANEL --- */
+#editor-panel {
+    display: none;
+    flex-direction: column;
+    gap: 12px;
+    padding-bottom: 8px;
+}
+
+body.editor-mode #editor-panel {
+    display: flex;
+}
+
+.editor-divider {
+    height: 1px;
+    background: rgba(255, 59, 48, 0.2);
+    margin: 4px 0;
+    position: relative;
+}
+
+.editor-divider::before {
+    content: 'CRITERIA WEIGHTS';
+    position: absolute;
+    top: -8px;
+    left: 0;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.5rem;
+    letter-spacing: 3px;
+    color: rgba(255, 59, 48, 0.5);
+    background: #07080c;
+    padding-right: 8px;
+}
+
+/* Toplam uyarı */
+#weight-total-warning {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.6rem;
+    letter-spacing: 1px;
+    padding: 6px 10px;
+    border-radius: 2px;
+    text-align: center;
+    display: none;
+}
+
+#weight-total-warning.error {
+    display: block;
+    background: rgba(255, 59, 48, 0.1);
+    border: 1px solid rgba(255, 59, 48, 0.3);
+    color: #ff3b30;
+    animation: pulse-warning 1.5s ease-in-out infinite;
+}
+
+#weight-total-warning.ok {
+    display: block;
+    background: rgba(0, 255, 136, 0.1);
+    border: 1px solid rgba(0, 255, 136, 0.3);
+    color: #00ff88;
+}
+
+@keyframes pulse-warning {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.5; }
+}
+
+/* --- KRİTER SLIDER'LARI --- */
+.criteria-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.criteria-row {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.criteria-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.criteria-label {
+    font-size: 0.65rem;
+    color: rgba(255, 255, 255, 0.6);
+    font-family: 'Inter', sans-serif;
+}
+
+.criteria-value {
+    font-size: 0.7rem;
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 600;
+    color: #ff3b30;
+    min-width: 36px;
+    text-align: right;
+}
+
+.criteria-slider {
+    -webkit-appearance: none;
+    width: 100%;
+    height: 3px;
+    background: rgba(255, 59, 48, 0.15);
+    border-radius: 2px;
+    outline: none;
+    cursor: pointer;
+}
+
+.criteria-slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #ff3b30;
+    cursor: pointer;
+    box-shadow: 0 0 8px rgba(255, 59, 48, 0.6);
+}
+
+.criteria-slider::-webkit-slider-runnable-track {
+    background: linear-gradient(to right, #ff3b30 var(--val, 0%), rgba(255,59,48,0.15) var(--val, 0%));
+    border-radius: 2px;
+    height: 3px;
+}
+
+/* Reset butonu */
+.editor-reset-btn {
+    width: 100%;
+    padding: 7px;
+    background: transparent;
+    border: 1px solid rgba(0, 212, 255, 0.3);
+    color: rgba(0, 212, 255, 0.7);
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.55rem;
+    letter-spacing: 2px;
+    cursor: pointer;
+    border-radius: 2px;
+    transition: all 0.2s ease;
+    margin-top: 4px;
+}
+
+.editor-reset-btn:hover {
+    background: rgba(0, 212, 255, 0.1);
+    border-color: #00d4ff;
+    color: #00d4ff;
+}
+
+/* --- MULTI-THUMB SLIDER (Renk Eşikleri) --- */
+.threshold-section {
+    display: none;
+}
+
+body.editor-mode .threshold-section {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.threshold-track-wrapper {
+    position: relative;
+    height: 28px;
+    margin: 8px 0;
+}
+
+.threshold-track {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 100%;
+    height: 6px;
+    border-radius: 3px;
+    background: linear-gradient(to right,
+        #00ff88 0%,
+        #00ff88 var(--t1, 38%),
+        #ffd700 var(--t1, 38%),
+        #ffd700 var(--t2, 46%),
+        #ff8c00 var(--t2, 46%),
+        #ff8c00 var(--t3, 54%),
+        #ff2244 var(--t3, 54%),
+        #ff2244 100%
+    );
+}
+
+.threshold-thumb {
+    position: absolute;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #ffffff;
+    border: 2px solid #ff3b30;
+    cursor: grab;
+    box-shadow: 0 0 8px rgba(255, 59, 48, 0.6);
+    z-index: 10;
+    transition: box-shadow 0.15s;
+}
+
+.threshold-thumb:active {
+    cursor: grabbing;
+    box-shadow: 0 0 14px rgba(255, 59, 48, 0.9);
+}
+
+.threshold-labels {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.55rem;
+    font-family: 'Orbitron', sans-serif;
+    color: rgba(255, 255, 255, 0.3);
+    margin-top: 4px;
+}
+
+/* Editor modda legend renkleri */
+body.editor-mode .legend-item:nth-child(1) .legend-dot { background: #ff2244 !important; }
+body.editor-mode .legend-item:nth-child(2) .legend-dot { background: #ff8c00 !important; }
+body.editor-mode .legend-item:nth-child(3) .legend-dot { background: #ffd700 !important; }
+body.editor-mode .legend-item:nth-child(4) .legend-dot { background: #00ff88 !important; }
+
+/* Simülasyon modu sağ panel başlık */
+#sim-mode-badge {
+    display: none;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.55rem;
+    letter-spacing: 2px;
+    color: #ff3b30;
+    border: 1px solid rgba(255, 59, 48, 0.3);
+    padding: 3px 8px;
+    border-radius: 2px;
+    margin-bottom: 8px;
+    text-align: center;
+    animation: pulse-warning 2s ease-in-out infinite;
+}
+
+body.editor-mode #sim-mode-badge {
+    display: block;
+}

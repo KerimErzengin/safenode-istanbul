@@ -1,0 +1,205 @@
+/* ============================================
+   SAFENODE — MAP CSS
+   map.css
+   ============================================ */
+
+/* --- ANA LAYOUT --- */
+#main-content {
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    opacity: 0;
+    transition: opacity 0.8s ease;
+}
+
+#map {
+    flex: 1;
+    height: 100vh;
+    /* Sol panel ve sağ panel kadar içeriden başla */
+    margin-left: 280px;
+    margin-right: 320px;
+}
+
+/* --- TOOLTIP --- */
+#map-tooltip {
+    position: fixed;
+    background: rgba(7, 8, 12, 0.92);
+    border: 1px solid rgba(0, 212, 255, 0.3);
+    padding: 8px 14px;
+    border-radius: 4px;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.65rem;
+    color: #fff;
+    pointer-events: none;
+    z-index: 9999;
+    letter-spacing: 1px;
+    backdrop-filter: blur(8px);
+    display: none;
+    line-height: 1.6;
+}
+
+/* --- ÜSTTE NAVİGASYON BARI --- */
+#map-nav {
+    position: fixed;
+    top: 16px;
+    left: 16px;
+    z-index: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.65rem;
+    letter-spacing: 2px;
+    color: rgba(0, 212, 255, 0.7);
+}
+
+.nav-breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(7, 8, 12, 0.8);
+    border: 1px solid rgba(0, 212, 255, 0.15);
+    padding: 6px 12px;
+    border-radius: 4px;
+    backdrop-filter: blur(8px);
+}
+
+.nav-breadcrumb span {
+    color: rgba(255, 255, 255, 0.4);
+    font-size: 0.6rem;
+}
+
+.nav-breadcrumb .active {
+    color: #ffffff;
+}
+
+.nav-reset-btn {
+    background: rgba(7, 8, 12, 0.8);
+    border: 1px solid rgba(0, 212, 255, 0.2);
+    color: rgba(0, 212, 255, 0.7);
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.6rem;
+    letter-spacing: 2px;
+    backdrop-filter: blur(8px);
+    transition: all 0.2s ease;
+}
+
+.nav-reset-btn:hover {
+    background: rgba(0, 212, 255, 0.1);
+    border-color: rgba(0, 212, 255, 0.5);
+    color: #00d4ff;
+}
+
+/* --- PULSE EFEKTİ (En riskli bölgeler) --- */
+@keyframes pulse-ring {
+    0%   { transform: scale(0.8); opacity: 1; }
+    100% { transform: scale(2.0); opacity: 0; }
+}
+
+.pulse-marker {
+    position: relative;
+    width: 12px;
+    height: 12px;
+}
+
+.pulse-marker::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    border-radius: 50%;
+    background: #ff2244;
+    animation: pulse-ring 1.5s ease-out infinite;
+}
+
+/* --- GOOGLE MAPS INFO WINDOW OVERRIDE --- */
+.gm-style .gm-style-iw-c {
+    background: #07080c !important;
+    border: 1px solid rgba(0, 212, 255, 0.3) !important;
+    border-radius: 4px !important;
+    padding: 0 !important;
+}
+
+.gm-style .gm-style-iw-d {
+    overflow: hidden !important;
+}
+
+.gm-style .gm-style-iw-t::after {
+    background: #07080c !important;
+}
+
+.gm-ui-hover-effect {
+    filter: invert(1) !important;
+}
+
+/* --- İSTANBUL GENEL SNAS BADGE --- */
+#istanbul-snas-badge {
+    position: fixed;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(7, 8, 12, 0.85);
+    border: 1px solid rgba(0, 212, 255, 0.2);
+    padding: 10px 24px;
+    border-radius: 4px;
+    backdrop-filter: blur(12px);
+    z-index: 600;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-family: 'Orbitron', sans-serif;
+}
+
+.badge-label {
+    font-size: 0.55rem;
+    letter-spacing: 3px;
+    color: rgba(0, 212, 255, 0.6);
+    text-transform: uppercase;
+}
+
+.badge-value {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #ffd700;
+    text-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+}
+
+.badge-level {
+    font-size: 0.55rem;
+    letter-spacing: 2px;
+    color: #ff8c00;
+    border: 1px solid rgba(255, 140, 0, 0.3);
+    padding: 3px 8px;
+    border-radius: 2px;
+}
+
+/* --- DİL TOGGLE BUTONU --- */
+.lang-btn {
+    background: rgba(7, 8, 12, 0.8);
+    border: 1px solid rgba(0, 212, 255, 0.2);
+    color: rgba(0, 212, 255, 0.5);
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 0.6rem;
+    letter-spacing: 1px;
+    backdrop-filter: blur(8px);
+    transition: all 0.2s ease;
+}
+
+.lang-btn:hover {
+    background: rgba(0, 212, 255, 0.1);
+    border-color: rgba(0, 212, 255, 0.4);
+    color: #00d4ff;
+}
+
+.lang-btn.active {
+    background: rgba(0, 212, 255, 0.15);
+    border-color: #00d4ff;
+    color: #00d4ff;
+}
